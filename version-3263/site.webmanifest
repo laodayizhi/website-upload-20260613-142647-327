@@ -1,0 +1,8 @@
+{
+    "name": "国产好剧",
+    "short_name": "国产好剧",
+    "start_url": "./index.html",
+    "display": "standalone",
+    "background_color": "#ffffff",
+    "theme_color": "#fb7185"
+}

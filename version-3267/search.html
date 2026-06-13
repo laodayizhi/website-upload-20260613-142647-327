@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>影片搜索_国产影视大全免费在线观看_高清电影电视剧点播-实时影视</title>
+  <meta name="description" content="实时影视搜索页，可按影片名称、地区、年份、题材与类型快速查找高清电影电视剧内容。">
+  <meta name="keywords" content="国产影视大全免费在线观看_高清电影电视剧点播-实时影视,国产,视频,免费,在线观看,高清,影视大全,影片搜索,影视搜索">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <nav class="main-nav" aria-label="主导航">
+    <a class="brand" href="index.html" aria-label="实时影视首页">
+      <span class="brand-icon">影</span>
+      <span class="brand-text">实时影视</span>
+    </a>
+    <button class="nav-toggle" type="button" aria-label="展开导航" data-nav-toggle>
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <div class="nav-panel" data-nav-panel>
+      <div class="nav-links">
+        <a class="nav-link " href="index.html">首页</a>
+        <a class="nav-link " href="categories.html">分类</a>
+        <a class="nav-link " href="ranking.html">排行榜</a>
+          <a class="nav-link " href="category-selected.html">精选</a>
+          <a class="nav-link " href="category-cinema.html">电影</a>
+          <a class="nav-link " href="category-drama.html">剧集</a>
+          <a class="nav-link " href="category-suspense.html">悬疑</a>
+          <a class="nav-link " href="category-romance.html">爱情</a>
+          <a class="nav-link " href="category-fantasy.html">奇幻</a>
+      </div>
+      <form class="nav-search" action="search.html" method="get">
+        <input type="search" name="q" placeholder="搜索视频..." autocomplete="off">
+        <button type="submit">搜索</button>
+      </form>
+    </div>
+  </nav>
+</header>
+<main class="container page-main">
+  <section class="page-hero soft-hero search-hero">
+    <p class="eyebrow">Search</p>
+    <h1>影片搜索</h1>
+    <p>输入片名、地区、类型、年份或题材关键词，快速查找对应影片详情。</p>
+    <form class="big-search" action="search.html" method="get">
+      <input type="search" name="q" placeholder="搜索视频..." autofocus>
+      <button type="submit">搜索</button>
+    </form>
+  </section>
+  <section class="search-status" data-search-status></section>
+  <section class="movie-grid movie-grid-4 page-grid" id="search-results" aria-live="polite"></section>
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <div class="footer-logo">实时影视</div>
+      <p>高清电影电视剧点播，聚合多类型影片与剧集，提供清晰的分类、搜索与推荐入口。</p>
+    </div>
+    <div class="footer-links">
+      <h2>频道导航</h2>
+      <div>
+          <a href="category-selected.html">精选热播</a>
+          <a href="category-cinema.html">高清电影</a>
+          <a href="category-drama.html">剧集连看</a>
+          <a href="category-suspense.html">悬疑探案</a>
+          <a href="category-romance.html">喜剧爱情</a>
+          <a href="category-fantasy.html">奇幻冒险</a>
+          <a href="category-action.html">动作科幻</a>
+          <a href="category-youth.html">青春校园</a>
+          <a href="category-family.html">家庭剧情</a>
+          <a href="category-global.html">海外佳作</a>
+      </div>
+    </div>
+    <div class="footer-links">
+      <h2>快捷入口</h2>
+      <div>
+        <a href="index.html">首页推荐</a>
+        <a href="categories.html">全部分类</a>
+        <a href="ranking.html">热播排行</a>
+        <a href="search.html">影片搜索</a>
+      </div>
+    </div>
+  </div>
+</footer>
+  <script src="assets/js/site.js"></script>
+  <script src="assets/js/search-data.js"></script>
+<script>
+var _hmt = _hmt || [];
+(function() {
+  var hm = document.createElement("script");
+  hm.src = "https://hm.baidu.com/hm.js?95df08bc498ee0333203841fd6fee1eb";
+  var s = document.getElementsByTagName("script")[0]; 
+  s.parentNode.insertBefore(hm, s);
+})();
+</script>
+</body>
+</html>
